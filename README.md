@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Jackson Fraser, Aeronautical Engineering, University of Glasgow" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:13808A&height=200&section=header&text=Jackson%20Fraser&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Aeronautical%20Engineering%2C%20University%20of%20Glasgow&descSize=18&descAlignY=57" />
+  <img width="100%" alt="Jackson Fraser, Aeronautical Engineering, University of Glasgow" src="assets/jet-0.svg" />
 </p>
 
 <p align="center">
@@ -15,11 +15,9 @@
 - Interested in derivatives pricing, market making, commodities and the statistics of noisy real-world data.
 - Outside of code: golf, rugby, skiing.
 
-## Projects
+<img width="100%" alt="" src="assets/jet-1.svg" />
 
-<p align="center">
-  <a href="https://github.com/jacksonfraser-aero/eu-gas-balance"><img width="85%" alt="EU gas storage forecast to 31 March 2027" src="https://raw.githubusercontent.com/jacksonfraser-aero/eu-gas-balance/main/figures/forecast_fan.png" /></a>
-</p>
+## Projects
 
 **Markets and pricing**
 - [eu-gas-balance](https://github.com/jacksonfraser-aero/eu-gas-balance): end-of-winter gas storage forecasts for Europe and the US with backtests, and LNG cargoes into the Baltic counted from AIS ship data. Built in December 2026, with a [dashboard](https://jacksonfraser-aero.github.io/eu-gas-balance/).
@@ -33,6 +31,8 @@
 **Engineering**
 - [f16-flight-simulator](https://github.com/jacksonfraser-aero/f16-flight-simulator): six-degree-of-freedom F-16 flight dynamics model in Python.
 
+<img width="100%" alt="" src="assets/jet-2.svg" />
+
 ## Tools
 
 <p align="center">
@@ -40,4 +40,4 @@
 </p>
 <p align="center">pandas · NumPy · statsmodels · Gymnasium · Catch2 · Quarto</p>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:13808A&height=100&section=footer" />
+<img width="100%" alt="" src="assets/jet-3.svg" />
