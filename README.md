@@ -15,8 +15,6 @@
 - Interested in derivatives pricing, market making, commodities and the statistics of noisy real-world data.
 - Outside of code: golf, rugby, skiing.
 
-<img width="100%" alt="" src="assets/jet-1.svg" />
-
 ## Projects
 
 **Markets and pricing**
@@ -31,7 +29,7 @@
 **Engineering**
 - [f16-flight-simulator](https://github.com/jacksonfraser-aero/f16-flight-simulator): six-degree-of-freedom F-16 flight dynamics model in Python.
 
-<img width="100%" alt="" src="assets/jet-2.svg" />
+<a href="https://github.com/jacksonfraser-aero/f16-flight-simulator"><img width="100%" alt="ASCII F-16 flying a path from my flight simulator" src="assets/jet-2.svg" /></a>
 
 ## Tools
 
@@ -39,5 +37,3 @@
   <img alt="Python, C++, PostgreSQL, scikit-learn, LaTeX, Git, GitHub Actions, VS Code" src="https://skillicons.dev/icons?i=py,cpp,postgres,sklearn,latex,git,githubactions,vscode" />
 </p>
 <p align="center">pandas · NumPy · statsmodels · Gymnasium · Catch2 · Quarto</p>
-
-<img width="100%" alt="" src="assets/jet-3.svg" />
