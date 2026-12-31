@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214">
 <defs><linearGradient id="g"><stop stop-color="#0B2545"/><stop offset="1" stop-color="#13808A"/></linearGradient></defs>
-<rect width="480" height="130" rx="10" fill="url(#g)"/>
+<rect width="480" height="214" rx="12" fill="url(#g)"/>
 <g fill="none" stroke="#D5E8EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M312.0 34.0L319.0 44.1L326.0 53.2L333.0 61.3L340.0 68.5L347.0 74.7L354.0 80.0L361.0 84.3L368.0 87.7L375.0 90.1L382.0 91.5L389.0 92.0L396.0 91.5L403.0 90.1L410.0 87.7L417.0 84.3L424.0 80.0L431.0 74.7L438.0 68.5L445.0 61.3L452.0 53.2"/><circle cx="319" cy="49" r="3" fill="#5FC3CC" stroke="none"/><circle cx="333" cy="55" r="3" fill="#5FC3CC" stroke="none"/><circle cx="347" cy="79" r="3" fill="#5FC3CC" stroke="none"/><circle cx="361" cy="81" r="3" fill="#5FC3CC" stroke="none"/><circle cx="375" cy="95" r="3" fill="#5FC3CC" stroke="none"/><circle cx="389" cy="88" r="3" fill="#5FC3CC" stroke="none"/><circle cx="403" cy="93" r="3" fill="#5FC3CC" stroke="none"/><circle cx="417" cy="79" r="3" fill="#5FC3CC" stroke="none"/><circle cx="431" cy="79" r="3" fill="#5FC3CC" stroke="none"/><circle cx="445" cy="58" r="3" fill="#5FC3CC" stroke="none"/></g>
+<path d="M24 116H456" stroke="#5FC3CC" stroke-opacity=".35"/>
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="24" y="62" font-size="21" font-weight="700" fill="#fff">vol-smile-pricer</text>
-<text x="24" y="86" font-size="15" fill="#D5E8EC">Options pricing</text></g>
+<text x="24" y="86" font-size="15" fill="#D5E8EC">Options pricing</text><text x="24" y="146" font-size="15" fill="#fff">C++ Black-Scholes and binomial pricer with Greeks. Python</text><text x="24" y="169" font-size="15" fill="#fff">fits the implied-vol smile on AAPL options and compares</text><text x="24" y="192" font-size="15" fill="#fff">delta-hedging P&amp;L under flat and smile vol.</text></g>
 </svg>

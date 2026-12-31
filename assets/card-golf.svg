@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214">
 <defs><linearGradient id="g"><stop stop-color="#0B2545"/><stop offset="1" stop-color="#13808A"/></linearGradient></defs>
-<rect width="480" height="130" rx="10" fill="url(#g)"/>
+<rect width="480" height="214" rx="12" fill="url(#g)"/>
 <g fill="none" stroke="#D5E8EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M310 100Q380 78 456 100"/><path d="M392 89V28L426 40L392 52"/><circle cx="350" cy="86" r="4" fill="#D5E8EC"/><path d="M334 30l-5 12" stroke="#5FC3CC"/><path d="M346 50l-5 12" stroke="#5FC3CC"/><path d="M362 26l-5 12" stroke="#5FC3CC"/><path d="M440 58l-5 12" stroke="#5FC3CC"/><path d="M452 30l-5 12" stroke="#5FC3CC"/></g>
+<path d="M24 116H456" stroke="#5FC3CC" stroke-opacity=".35"/>
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="24" y="62" font-size="21" font-weight="700" fill="#fff">Golf pricing and demand</text>
-<text x="24" y="86" font-size="15" fill="#D5E8EC">Demand modelling and databases</text></g>
+<text x="24" y="86" font-size="15" fill="#D5E8EC">Demand modelling and databases</text><text x="24" y="146" font-size="15" fill="#fff">A weather and demand model and a point-in-time pricing</text><text x="24" y="169" font-size="15" fill="#fff">database. The code is private because the data isn't mine</text><text x="24" y="192" font-size="15" fill="#fff">to publish.</text></g>
 </svg>
