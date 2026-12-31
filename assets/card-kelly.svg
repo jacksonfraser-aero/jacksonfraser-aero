@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130">
+<defs><linearGradient id="g"><stop stop-color="#0B2545"/><stop offset="1" stop-color="#13808A"/></linearGradient></defs>
+<rect width="480" height="130" rx="10" fill="url(#g)"/>
+<g fill="none" stroke="#D5E8EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="312" y="45" width="40" height="40" rx="8"/><circle cx="323" cy="56" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="341" cy="74" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="332" cy="65" r="3.2" fill="#D5E8EC" stroke="none"/><rect x="362" y="45" width="40" height="40" rx="8"/><circle cx="373" cy="56" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="391" cy="56" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="373" cy="74" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="391" cy="74" r="3.2" fill="#D5E8EC" stroke="none"/><rect x="412" y="45" width="40" height="40" rx="8"/><circle cx="423" cy="56" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="441" cy="56" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="432" cy="65" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="423" cy="74" r="3.2" fill="#D5E8EC" stroke="none"/><circle cx="441" cy="74" r="3.2" fill="#D5E8EC" stroke="none"/></g>
+<g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><text x="24" y="62" font-size="21" font-weight="700" fill="#fff">kelly-betting-simulator</text>
+<text x="24" y="86" font-size="15" fill="#D5E8EC">Bet sizing and market making</text></g>
+</svg>
