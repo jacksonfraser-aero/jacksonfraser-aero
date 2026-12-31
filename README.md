@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Jackson Fraser, Aeronautical Engineering, University of Glasgow" src="assets/jet-0.svg" />
+  <img width="100%" alt="Jackson Fraser, University of Glasgow" src="assets/jet-0.svg" />
 </p>
 
 <p align="center">
